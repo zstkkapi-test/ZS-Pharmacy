@@ -1,3 +1,6 @@
+CREATE DATABASE pharmacy;
+
+USE pharmacy;
 
 CREATE TABLE `role` (
     `role_id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
