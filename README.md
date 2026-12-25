@@ -1,2 +1,2 @@
 # ZS-Pharmacy
-Java medical application with tomcat and ai 
+Java medical ( pharmacy ) application with tomcat and medgemma2 ai  
