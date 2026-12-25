@@ -1,4 +1,4 @@
-package com.zs.medical;
+package com.zs.pharmacy;
 
 import java.util.List;
 
